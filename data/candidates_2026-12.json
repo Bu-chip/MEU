@@ -1,0 +1,9 @@
+{
+  "meta": {
+    "generated_at": "2026-12-04T05:13:20Z",
+    "month": "2026-12",
+    "schema": "candidato = canónico sin id + band_location, source_tags, discovered_at; los id se asignan al merge"
+  },
+  "candidates": [],
+  "deferred_oleada2": []
+}
